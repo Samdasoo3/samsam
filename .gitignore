@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*:Zone.Identifier
+main_backup.py
+data_backup.json
+testmain.py
